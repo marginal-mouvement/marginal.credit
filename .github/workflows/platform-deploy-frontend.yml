@@ -1,23 +1,23 @@
-name: Deploy frontend
+name: Deploy platform frontend
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - "apps/platform/platform-frontend/**"
       - "packages/ui/**"
-      - ".github/workflows/deploy-frontend.yml"
+      - ".github/workflows/platform-deploy-frontend.yml"
   workflow_dispatch:
 
 concurrency:
-  group: production-frontend
+  group: platform-production-frontend
   cancel-in-progress: true
 
 jobs:
   deploy:
-    name: Build and Deploy Frontend
+    name: Build and Deploy platform Frontend
     runs-on: ubuntu-latest
-    environment: production-backend
+    environment: platform-production
     
     steps:
       - name: Checkout
