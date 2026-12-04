@@ -61,6 +61,7 @@ export const ReaderRead = ({ readerId }: ReaderReadProps) => {
       },
     });
 
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     handleScan().catch(console.error);
   }, [dispatchReaderAction, handleScan, reader.keyId, readerId]);
 
