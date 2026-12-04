@@ -50,7 +50,7 @@ jobs:
           key: ${{ secrets.VPS_SSH_KEY }}
           script: |
             cat > /srv/key.marginalmouvement.com/backend/.env << 'EOF'
-            JWT_KEY=${{ secrets.JWT_KEY }}
+            JWT_KEY="${{ secrets.JWT_KEY }}"
             MONGO_URI=mongodb://127.0.0.1:27017?replicaSet=rs0
             PORT=4445
             EOF
