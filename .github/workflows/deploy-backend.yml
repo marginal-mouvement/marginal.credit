@@ -31,8 +31,7 @@ jobs:
 
       - name: Build backend
         working-directory: apps/platform/platform-backend
-        run: pnpm build
-
+        run: pnpm build:esbuild
       - name: Upload backend
         uses: burnett01/rsync-deployments@7.1.0
         with:
