@@ -1,0 +1,61 @@
+name: Deploy backend
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "apps/platform/platform-backend/**"
+      - "packages/sdk/**"
+      - "packages/backend-framework/**"
+      - "packages/sdk/**"
+      - "packages/platform-sdk/**"
+      - ".github/workflows/deploy-backend.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: production-backend
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Build and Deploy Backend
+    runs-on: ubuntu-latest
+    environment: production-backend
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup repository
+        uses: ./.github/actions/setup
+
+      - name: Build backend
+        working-directory: apps/platform/platform-backend
+        run: pnpm build
+
+      - name: Upload backend
+        uses: burnett01/rsync-deployments@7.1.0
+        with:
+          switches: -avzr --delete --exclude='.env' --exclude='ecosystem.config.cjs'
+          path: apps/platform/platform-backend/dist/
+          remote_path: /srv/key.marginalmouvement.com/backend
+          remote_host: ${{ secrets.VPS_HOST }}
+          remote_user: ${{ secrets.VPS_USER }}
+          remote_key: ${{ secrets.VPS_SSH_KEY }}
+
+      - name: Restart backend
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          script: |
+            cat > /srv/key.marginalmouvement.com/backend/.env << 'EOF'
+            JWT_KEY=${{ secrets.JWT_KEY }}
+            MONGO_URI=mongodb://127.0.0.1:27017?replicaSet=rs0
+            PORT=4445
+            EOF
+            cd /srv/key.marginalmouvement.com/backend/
+            pm2 restart key.marginalmouvement.com || pm2 start ecosystem.config.cjs
+            pm2 save
+      

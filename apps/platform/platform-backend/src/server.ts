@@ -8,7 +8,6 @@ import {
   Logger,
 } from "@marginal.credit/backend-framework";
 import { cors } from "hono/cors";
-import { serveStatic } from "@hono/node-server/serve-static";
 
 import { globalBoot } from "./boot/globalBoot";
 import { bootRoutes } from "./boot/bootRoutes";
@@ -29,11 +28,6 @@ const authenticateFunction = (ctx: Context) =>
 app.route("/api", bootRoutes(intentBus, authenticateFunction));
 
 app.onError(handleError(oops));
-
-const FRONTEND_RELATIVE_PATH = Environment.get("FRONTEND_RELATIVE_PATH");
-
-app.get("/*", serveStatic({ root: FRONTEND_RELATIVE_PATH }));
-app.get("*", serveStatic({ path: `${FRONTEND_RELATIVE_PATH}/index.html` }));
 
 serve(
   {

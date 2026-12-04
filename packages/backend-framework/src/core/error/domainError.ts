@@ -15,8 +15,8 @@ export class DomainError extends MakeErrorBuilder("Domain") {
     );
   }
 
-  static forbidden(beacause: string) {
-    return new this.Class(ErrorCode.FORBIDDEN, `Forbidden: ${beacause}`);
+  static forbidden(because: string) {
+    return new this.Class(ErrorCode.FORBIDDEN, `Forbidden: ${because}`);
   }
 
   static conflict(reason: string) {
