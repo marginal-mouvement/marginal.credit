@@ -1,26 +1,25 @@
-name: Deploy backend
+name: Deploy platform backend
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - "apps/platform/platform-backend/**"
-      - "packages/sdk/**"
       - "packages/backend-framework/**"
       - "packages/sdk/**"
       - "packages/platform-sdk/**"
-      - ".github/workflows/deploy-backend.yml"
+      - ".github/workflows/platform-deploy-backend.yml"
   workflow_dispatch:
 
 concurrency:
-  group: production-backend
+  group: platform-production-backend
   cancel-in-progress: true
 
 jobs:
   deploy:
-    name: Build and Deploy Backend
+    name: Build and Deploy platform Backend
     runs-on: ubuntu-latest
-    environment: production-backend
+    environment: platform-production
     
     steps:
       - name: Checkout
