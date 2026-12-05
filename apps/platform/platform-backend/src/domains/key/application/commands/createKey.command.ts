@@ -12,7 +12,7 @@ import type { Actor } from "../../../auth/domain/actor";
 import { Key } from "../../domain/key";
 import type { KeyStore } from "../key.store";
 import type { ShowId } from "../../../show/domain/showId";
-import type { ShowStore } from "../../../show/applicatioin/show.store";
+import type { ShowStore } from "../../../show/application/show.store";
 import { Show } from "../../../show/domain/show";
 
 export class CreateKeyCommand extends Command<{ id: KeyId }> {

@@ -11,6 +11,7 @@ import { bootAuth } from "../domains/auth/boot/bootAuth";
 import { bootKey } from "../domains/key/boot/bootKey";
 import { bootShow } from "../domains/show/boot/bootShow";
 import { bootTransfer } from "../domains/transfer/boot/bootTransfer";
+import { bootProduct } from "../domains/product/boot/bootProduct";
 
 export function globalBoot() {
   const intentBus = new InMemoryIntentBus();
@@ -33,6 +34,10 @@ export function globalBoot() {
   );
 
   bootTransfer(db, intentBus, eventBus);
+
+  bootProduct(db, intentBus);
+
+  // bootMedia(db, intentBus, transactionPerformer);
 
   const { authenticator } = bootAuth(db, keyStore, dateTimeService);
 

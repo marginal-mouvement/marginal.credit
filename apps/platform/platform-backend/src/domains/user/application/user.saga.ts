@@ -5,7 +5,7 @@ import { CreditUserBalanceCommand } from "./commands/creditUserBalance.command";
 
 import { UserCreated } from "../domain/user";
 import { Actor } from "../../auth/domain/actor";
-import type { ShowStore } from "../../show/applicatioin/show.store";
+import type { ShowStore } from "../../show/application/show.store";
 import { Show } from "../../show/domain/show";
 
 export class UserSaga extends Saga {

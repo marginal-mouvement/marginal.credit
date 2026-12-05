@@ -8,6 +8,7 @@ import {
   Logger,
 } from "@marginal.credit/backend-toolkit";
 import { cors } from "hono/cors";
+import { serveStatic } from "@hono/node-server/serve-static";
 
 import { globalBoot } from "./boot/globalBoot";
 import { bootRoutes } from "./boot/bootRoutes";
@@ -27,12 +28,18 @@ const authenticateFunction = (ctx: Context) =>
 
 app.route("/api", bootRoutes(intentBus, authenticateFunction));
 
+const isProduction = process.env.NODE_ENV === "production";
+
+if (!isProduction) {
+  app.get("/uploads/*", serveStatic({ root: "./" }));
+}
+
 app.onError(handleError(oops));
 
 serve(
   {
     fetch: app.fetch,
-    hostname: "0.0.0.0",
+    hostname: "127.0.0.1",
     port: Number.parseInt(Environment.get("PORT"), 10),
   },
   console.log,

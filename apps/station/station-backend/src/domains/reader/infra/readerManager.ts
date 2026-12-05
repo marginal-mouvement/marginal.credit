@@ -78,7 +78,9 @@ export class ReaderManager {
     const now = this.dateTimeService.now();
 
     try {
-      const keyId = await reader.loadKeyId(this.path);
+      const keyId =
+        (await reader.loadKeyId(this.path)) ??
+        (await reader.loadKeyId("marginal.credit"));
 
       if (!keyId) {
         await this.subscriptionRegistry.publish(

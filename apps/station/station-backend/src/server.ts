@@ -29,7 +29,9 @@ app.route(
   bootEndpoints(readerManager, subscriptionRegistry, intentBus),
 );
 
-const FRONTEND_RELATIVE_PATH = Environment.get("FRONTEND_RELATIVE_PATH");
+const FRONTEND_RELATIVE_PATH = Environment.get(
+  "STATION_FRONTEND_RELATIVE_PATH",
+);
 
 app.get("/*", serveStatic({ root: FRONTEND_RELATIVE_PATH }));
 app.get("*", serveStatic({ path: `${FRONTEND_RELATIVE_PATH}/index.html` }));

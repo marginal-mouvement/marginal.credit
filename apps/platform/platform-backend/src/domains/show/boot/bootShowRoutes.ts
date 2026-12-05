@@ -5,9 +5,9 @@ import type {
 import { ShowApi } from "@marginal.credit/platform-sdk";
 
 import type { Actor } from "../../auth/domain/actor";
-import { CreateShowCommand } from "../applicatioin/commands/createShow.command";
+import { CreateShowCommand } from "../application/commands/createShow.command";
 import { HttpShowSerializer } from "../infra/http.show.serializer";
-import { AllShowsQuery } from "../applicatioin/queries/allShows.query";
+import { AllShowsQuery } from "../application/queries/allShows.query";
 
 export function bootShowRoutes(
   router: HonoRouter<Actor>,
