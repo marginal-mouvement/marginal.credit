@@ -28,7 +28,7 @@ export class CreateUploadCommandHandler extends CommandHandler(
 
     actor.ensureIsAtLeastStation();
 
-    const media = Media.create(name);
+    const media = Media.create(name as any);
 
     await this.mediaStore.save(media);
 
