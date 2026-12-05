@@ -1,6 +1,6 @@
 import { EsAggregate, EsEvent, On } from "@ddd-ts/core";
 import { Optional } from "@ddd-ts/shape";
-import { DomainError, UserId } from "@marginal.credit/backend-framework";
+import { DomainError, UserId } from "@marginal.credit/backend-toolkit";
 
 import { SessionId } from "./sessionId";
 import { Permission } from "./permission";

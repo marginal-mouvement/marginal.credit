@@ -3,7 +3,7 @@ import {
   type InMemoryIntentBus,
   KeyId,
   UserId,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 import { UserApi } from "@marginal.credit/platform-sdk";
 
 import type { Actor } from "../../auth/domain/actor";

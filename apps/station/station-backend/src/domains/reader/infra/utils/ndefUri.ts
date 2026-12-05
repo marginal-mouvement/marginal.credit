@@ -1,4 +1,4 @@
-import { InfrastructureError } from "@marginal.credit/backend-framework";
+import { InfrastructureError } from "@marginal.credit/backend-toolkit";
 
 import type { UriPrefix } from "./uriPrefix";
 

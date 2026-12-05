@@ -1,4 +1,4 @@
-import { MongoStore } from "@marginal.credit/backend-framework";
+import { MongoStore } from "@marginal.credit/backend-toolkit";
 import type { Db } from "mongodb";
 
 import { MongoShowSerializer } from "./mongo.show.serializer";

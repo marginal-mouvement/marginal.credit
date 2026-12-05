@@ -4,7 +4,7 @@ import {
   CommandHandler,
   Command,
   UserId,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 import type { StationTopics } from "@marginal.credit/station-sdk";
 
 export class CreateSubscriptionCommand extends Command<{

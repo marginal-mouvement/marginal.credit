@@ -14,7 +14,7 @@
     "@ddd-ts/core": "catalog:",
     "@ddd-ts/shape": "catalog:",
     "@hono/node-server": "catalog:",
-    "@marginal.credit/backend-framework": "workspace:*",
+    "@marginal.credit/backend-toolkit": "workspace:*",
     "@marginal.credit/platform-sdk": "workspace:*",
     "hono": "catalog:",
     "mongodb": "catalog:",

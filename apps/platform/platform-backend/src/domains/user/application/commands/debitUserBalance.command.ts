@@ -2,12 +2,12 @@ import type {
   DatetimeService,
   UserId,
   TransactionPerformer,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 import {
   ApplicationError,
   Command,
   CommandHandler,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 
 import type { UserStore } from "../user.store";
 import { User } from "../../domain/user";
@@ -46,7 +46,7 @@ export class DebitUserBalanceCommandHandler extends CommandHandler(
     const now = this.datetimeService.now();
 
     await this.transactionPerformer.perform(async (transaction) => {
-      const user = await this.userStore.load(userId);
+      const user = await this.userStore.load(userId, transaction);
 
       if (!user) {
         throw ApplicationError.notFound(User, userId);

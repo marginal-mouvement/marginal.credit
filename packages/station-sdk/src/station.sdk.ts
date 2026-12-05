@@ -1,4 +1,4 @@
-import { SDK } from "@marginal.credit/sdk";
+import { SDK } from "@marginal.credit/sdk-toolkit";
 
 import type { AnyStationSnapshot } from "./station.topics";
 import { AnyStationSnapshotSchema } from "./station.topics";

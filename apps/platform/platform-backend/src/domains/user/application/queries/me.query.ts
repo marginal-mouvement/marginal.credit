@@ -2,7 +2,7 @@ import {
   ApplicationError,
   Query,
   QueryHandler,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 
 import { User } from "../../domain/user";
 import type { Actor } from "../../../auth/domain/actor";

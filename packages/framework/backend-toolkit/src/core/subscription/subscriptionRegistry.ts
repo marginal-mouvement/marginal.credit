@@ -1,4 +1,4 @@
-import type { Topics } from "@marginal.credit/sdk";
+import type { Topics } from "@marginal.credit/sdk-toolkit";
 
 import type { SubscriptionId } from "../value";
 import { parallel } from "../concurrency";

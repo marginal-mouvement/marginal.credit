@@ -1,5 +1,5 @@
-import type { Topics } from "@marginal.credit/sdk";
-import { Snapshots } from "@marginal.credit/sdk";
+import type { Topics } from "@marginal.credit/sdk-toolkit";
+import { Snapshots } from "@marginal.credit/sdk-toolkit";
 import type { z } from "zod";
 
 import {

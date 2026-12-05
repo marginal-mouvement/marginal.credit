@@ -1,5 +1,5 @@
 import { Primitive } from "@ddd-ts/shape";
-import { ApplicationError } from "@marginal.credit/backend-framework";
+import { ApplicationError } from "@marginal.credit/backend-toolkit";
 
 const Grade = {
   Basic: 0,

@@ -1,5 +1,4 @@
-import { Environment } from "@marginal.credit/backend-framework";
-import { buildWithEsBuild, execute } from "@marginal.credit/tools";
+import { buildWithEsBuild, execute } from "@marginal.credit/utils";
 
 import packageJson from "../../../package.json";
 
@@ -10,7 +9,7 @@ const EXTERNAL_DEPS = [
 ] as const;
 
 async function build() {
-  const buildDest = Environment.get("STATION_BUILD_DEST");
+  const buildDest = "./dist";
 
   await buildWithEsBuild({
     packageJson,

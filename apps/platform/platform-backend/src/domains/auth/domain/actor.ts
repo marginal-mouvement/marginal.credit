@@ -1,4 +1,4 @@
-import { UserId } from "@marginal.credit/backend-framework";
+import { UserId } from "@marginal.credit/backend-toolkit";
 
 import { Permission } from "./permission";
 

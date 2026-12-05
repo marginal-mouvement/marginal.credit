@@ -1,4 +1,4 @@
-import type { KeyId } from "@marginal.credit/backend-framework";
+import type { KeyId } from "@marginal.credit/backend-toolkit";
 
 export interface RequestContext {
   getToken(): string | undefined;

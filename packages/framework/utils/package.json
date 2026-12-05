@@ -1,5 +1,5 @@
 {
-  "name": "@marginal.credit/tools",
+  "name": "@marginal.credit/utils",
   "version": "1.0.0",
   "license": "ISC",
   "exports": {
@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "esbuild": "catalog:",
-    "@marginal.credit/backend-framework": "workspace:*"
+    "@marginal.credit/backend-toolkit": "workspace:*"
   }
 }

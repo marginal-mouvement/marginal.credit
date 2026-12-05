@@ -3,7 +3,7 @@ import type {
   InMemoryTransaction,
 } from "@ddd-ts/store-inmemory";
 import { InMemoryStore } from "@ddd-ts/store-inmemory";
-import { DispatchingStore } from "@marginal.credit/backend-framework";
+import { DispatchingStore } from "@marginal.credit/backend-toolkit";
 
 import { MongoUserSerializer } from "./mongo.user.serializer";
 

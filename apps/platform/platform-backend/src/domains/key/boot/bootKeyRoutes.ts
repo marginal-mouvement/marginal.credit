@@ -2,7 +2,7 @@ import {
   type HonoRouter,
   type InMemoryIntentBus,
   KeyId,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 import { KeyApi } from "@marginal.credit/platform-sdk";
 
 import type { Actor } from "../../auth/domain/actor";

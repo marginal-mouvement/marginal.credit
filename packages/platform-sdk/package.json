@@ -10,7 +10,7 @@
     "format": "prettier . --check"
   },
   "dependencies": {
-    "@marginal.credit/sdk": "workspace:*",
+    "@marginal.credit/sdk-toolkit": "workspace:*",
     "zod": "catalog:"
   }
 }

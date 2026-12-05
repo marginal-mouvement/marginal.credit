@@ -1,4 +1,4 @@
-import { InfrastructureError } from "@marginal.credit/backend-framework";
+import { InfrastructureError } from "@marginal.credit/backend-toolkit";
 
 export class Type2Tlv {
   static readonly TLV_TERMINATOR = 0xfe;

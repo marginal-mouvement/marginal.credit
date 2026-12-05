@@ -1,7 +1,7 @@
 import type {
   HonoRouter,
   InMemoryIntentBus,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 import { ShowApi } from "@marginal.credit/platform-sdk";
 
 import type { Actor } from "../../auth/domain/actor";

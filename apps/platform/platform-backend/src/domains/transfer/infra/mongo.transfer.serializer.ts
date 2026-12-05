@@ -1,5 +1,5 @@
 import type { ISerializer } from "@ddd-ts/core";
-import { UserId } from "@marginal.credit/backend-framework";
+import { UserId } from "@marginal.credit/backend-toolkit";
 
 import { Transfer } from "../domain/transfer";
 import { TransferId } from "../domain/transferId";
