@@ -100,7 +100,7 @@ export const RefererStep = () => {
         <RadioGroup
           id="register-has-referer"
           value={hasParrainage}
-          className="max-w-sm"
+          className="max-w"
           onValueChange={(value) => setHasParrainage(value as "yes" | "no")}
         >
           <FieldLabel htmlFor="no">
@@ -120,7 +120,7 @@ export const RefererStep = () => {
               <FieldContent>
                 <FieldTitle>Oui</FieldTitle>
                 <FieldDescription>
-                  Toi et ton parrain gagnerez chacun <Kbd>50F</Kbd>.
+                  Toi et ton parrain gagnerez chacun <Kbd>50</Kbd> pts.
                 </FieldDescription>
               </FieldContent>
               <RadioGroupItem value="yes" id="yes" />

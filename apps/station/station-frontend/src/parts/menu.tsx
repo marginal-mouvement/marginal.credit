@@ -80,15 +80,6 @@ export const Menu = () => {
           <SidebarGroupContent>
             <SidebarMenu className="gap-1">
               <SidebarMenuItem>
-                <Link to="/station/products">
-                  <SidebarMenuButton
-                    isActive={location.pathname === "/station/products"}
-                  >
-                    <Tag /> Products
-                  </SidebarMenuButton>
-                </Link>
-              </SidebarMenuItem>
-              <SidebarMenuItem>
                 <Link to="/station/rewards">
                   <SidebarMenuButton
                     isActive={location.pathname === "/station/rewards"}
@@ -110,6 +101,15 @@ export const Menu = () => {
                     isActive={location.pathname === "/platform/shows"}
                   >
                     <Ticket /> Shows
+                  </SidebarMenuButton>
+                </Link>
+              </SidebarMenuItem>
+              <SidebarMenuItem>
+                <Link to="/platform/products">
+                  <SidebarMenuButton
+                    isActive={location.pathname === "/platform/products"}
+                  >
+                    <Tag /> Products
                   </SidebarMenuButton>
                 </Link>
               </SidebarMenuItem>

@@ -7,6 +7,9 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+apps/platform/platform-backend/uploads/*
+!apps/platform/platform-backend/uploads/.gitkeep
+
 .env
 .env.*
 !.env.example

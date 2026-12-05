@@ -1,3 +1,5 @@
+import type { SimpleShow } from "@marginal.credit/platform-sdk";
+
 import type { Show } from "../domain/show";
 
 export class HttpShowSerializer {
@@ -8,7 +10,7 @@ export class HttpShowSerializer {
       reward: show.reward,
       date: show.date,
       thumbnailUrl: show.thumbnailUrl,
-    };
+    } satisfies SimpleShow;
   }
 
   serializeShows(shows: Show[]) {

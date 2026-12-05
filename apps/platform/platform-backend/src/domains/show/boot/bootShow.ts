@@ -2,8 +2,8 @@ import type { InMemoryIntentBus } from "@marginal.credit/backend-toolkit";
 import type { Db } from "mongodb";
 
 import { MongoShowStore } from "../infra/mongo.show.store";
-import { CreateShowCommandHandler } from "../applicatioin/commands/createShow.command";
-import { AllShowsQueryHandler } from "../applicatioin/queries/allShows.query";
+import { CreateShowCommandHandler } from "../application/commands/createShow.command";
+import { AllShowsQueryHandler } from "../application/queries/allShows.query";
 
 export function bootShow(db: Db, intentBus: InMemoryIntentBus) {
   const showStore = new MongoShowStore(db);

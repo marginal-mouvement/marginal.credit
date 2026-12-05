@@ -10,6 +10,7 @@ import { bootUserRoutes } from "../domains/user/boot/bootUserRoutes";
 import { bootKeyRoutes } from "../domains/key/boot/bootKeyRoutes";
 import { bootShowRoutes } from "../domains/show/boot/bootShowRoutes";
 import { bootTransferRoutes } from "../domains/transfer/boot/bootTransferRoutes";
+import { bootProductRoutes } from "../domains/product/boot/bootProductRoutes";
 
 export function bootRoutes(
   intentBus: InMemoryIntentBus,
@@ -25,6 +26,8 @@ export function bootRoutes(
   bootShowRoutes(router, intentBus);
 
   bootTransferRoutes(router, intentBus);
+
+  bootProductRoutes(router, intentBus);
 
   return hono;
 }
