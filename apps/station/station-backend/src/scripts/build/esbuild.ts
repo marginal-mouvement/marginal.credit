@@ -1,4 +1,5 @@
-import { buildWithEsBuild, execute } from "../../../../../../packages/utils";
+import { buildWithEsBuild, execute } from "@marginal.credit/utils";
+
 import packageJson from "../../../package.json";
 
 const EXTERNAL_DEPS = [

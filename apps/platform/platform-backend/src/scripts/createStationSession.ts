@@ -1,6 +1,6 @@
 import { Environment, UserId } from "@marginal.credit/backend-toolkit";
 import { AlgorithmTypes } from "hono/jwt";
-import { execute } from "packages/utils";
+import { execute } from "@marginal.credit/utils";
 
 import { MongoSessionStore } from "../domains/auth/infra/mongo.session.store";
 import { db } from "../infra/db";
