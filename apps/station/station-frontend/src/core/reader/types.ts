@@ -2,7 +2,7 @@ import type {
   ReaderApi,
   AnyStationSnapshot,
 } from "@marginal.credit/station-sdk";
-import type { ResultOf } from "@marginal.credit/sdk";
+import type { ResultOf } from "@marginal.credit/sdk-toolkit";
 
 export interface Reader {
   id: string;

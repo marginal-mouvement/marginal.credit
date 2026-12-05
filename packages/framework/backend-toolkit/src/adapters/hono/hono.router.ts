@@ -6,7 +6,7 @@ import type {
   PayloadOf,
   ResultOf,
   Topics,
-} from "@marginal.credit/sdk";
+} from "@marginal.credit/sdk-toolkit";
 import { streamSSE } from "hono/streaming";
 
 import type { IActor, Router } from "../../core/router/router";

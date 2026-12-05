@@ -2,7 +2,7 @@ import {
   InMemoryIntentBus,
   NodeDatetimeService,
   SubscriptionRegistry,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 import type { StationTopics } from "@marginal.credit/station-sdk";
 
 import { bootReader } from "../domains/reader/boot/bootReader";

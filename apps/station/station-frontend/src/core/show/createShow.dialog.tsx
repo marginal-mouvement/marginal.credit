@@ -2,7 +2,7 @@ import { type ReactNode, useCallback, useState } from "react";
 import { Plus } from "lucide-react";
 import { toast } from "sonner";
 import type { ShowApi } from "@marginal.credit/platform-sdk";
-import type { PayloadOf } from "@marginal.credit/sdk";
+import type { PayloadOf } from "@marginal.credit/sdk-toolkit";
 import {
   Dialog,
   DialogContent,

@@ -3,7 +3,7 @@ import type {
   AnyContractWithoutAuth,
   PayloadOf,
   ResultOf,
-} from "@marginal.credit/sdk";
+} from "@marginal.credit/sdk-toolkit";
 
 import type { UserId } from "../value";
 

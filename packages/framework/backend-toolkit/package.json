@@ -1,5 +1,5 @@
 {
-  "name": "@marginal.credit/backend-framework",
+  "name": "@marginal.credit/backend-toolkit",
   "version": "1.0.0",
   "license": "ISC",
   "exports": {
@@ -12,7 +12,7 @@
   "dependencies": {
     "@ddd-ts/core": "catalog:",
     "@ddd-ts/shape": "catalog:",
-    "@marginal.credit/sdk": "workspace:*",
+    "@marginal.credit/sdk-toolkit": "workspace:*",
     "crypto": "^1.0.1",
     "dotenv": "^17.3.1",
     "hono": "catalog:",
@@ -22,6 +22,6 @@
   },
   "devDependencies": {
     "@ddd-ts/types": "^0.0.35",
-    "@marginal.credit/sdk": "workspace:*"
+    "@marginal.credit/sdk-toolkit": "workspace:*"
   }
 }

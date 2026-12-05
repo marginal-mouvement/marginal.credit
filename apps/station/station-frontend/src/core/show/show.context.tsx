@@ -6,7 +6,7 @@ import {
   useState,
 } from "react";
 import { ShowApi, type SimpleShow } from "@marginal.credit/platform-sdk";
-import type { PayloadOf } from "@marginal.credit/sdk";
+import type { PayloadOf } from "@marginal.credit/sdk-toolkit";
 
 import { platformSDK } from "../platform/platformSDK.ts";
 

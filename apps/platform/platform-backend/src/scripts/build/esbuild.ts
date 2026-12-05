@@ -1,4 +1,4 @@
-import { buildWithEsBuild, execute } from "@marginal.credit/tools";
+import { buildWithEsBuild, execute } from "@marginal.credit/utils";
 
 import packageJson from "../../../package.json";
 

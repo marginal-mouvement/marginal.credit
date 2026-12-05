@@ -1,4 +1,4 @@
-import { Logger } from "@marginal.credit/backend-framework";
+import { Logger } from "@marginal.credit/backend-toolkit";
 
 export function execute(fn: () => Promise<void>) {
   const logger = new Logger(fn.name);
@@ -7,5 +7,8 @@ export function execute(fn: () => Promise<void>) {
       logger.error(error);
       process.exit(1);
     })
-    .then(() => process.exit(0));
+    .then(() => {
+      logger.log("Executed successfully.");
+      process.exit(0);
+    });
 }

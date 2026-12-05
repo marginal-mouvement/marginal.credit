@@ -1,7 +1,7 @@
 import { build as buildEsBuild, type BuildOptions } from "esbuild";
 
-import fs from "fs";
-import path from "path";
+import * as path from "node:path";
+import * as fs from "node:fs";
 
 type PackageJson = {
   name: string;
@@ -155,6 +155,7 @@ export async function buildWithEsBuild<DependencyName extends string>({
     sourcemap: false,
     tsconfig,
     external: [...external],
+    keepNames: true,
     ...buildOptions,
   });
 

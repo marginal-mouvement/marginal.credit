@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@hono/node-server": "catalog:",
-    "@marginal.credit/backend-framework": "workspace:*",
+    "@marginal.credit/backend-toolkit": "workspace:*",
     "@tockawa/nfc-pcsc": "^0.9.3",
     "hono": "catalog:",
     "nodemon": "^3.1.14"

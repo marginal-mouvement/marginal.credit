@@ -2,8 +2,8 @@ import { Hono } from "hono";
 import type {
   IntentBus,
   SubscriptionRegistry,
-} from "@marginal.credit/backend-framework";
-import { HonoRouter, KeyId, UserId } from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
+import { HonoRouter, KeyId, UserId } from "@marginal.credit/backend-toolkit";
 import type { StationTopics } from "@marginal.credit/station-sdk";
 import { ReaderApi, SubscriptionApi } from "@marginal.credit/station-sdk";
 

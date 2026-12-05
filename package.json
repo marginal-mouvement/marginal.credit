@@ -20,7 +20,7 @@
   "devDependencies": {
     "@eslint/compat": "^2.0.3",
     "@eslint/js": "^9.39.2",
-    "@marginal.credit/tools": "workspace:*",
+    "@marginal.credit/utils": "workspace:*",
     "@pokusew/pcsclite": "^0.6.0",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",

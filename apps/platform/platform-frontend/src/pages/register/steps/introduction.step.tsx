@@ -8,7 +8,7 @@ export const IntroductionStep = () => {
   const { setStep } = useRegister();
   return (
     <section className="flex flex-col gap-4">
-      <div className="flex justify-center animate-bounce">
+      <div className="flex justify-center">
         <img className="max-w-32" src={key} alt="key" />
       </div>
       <h1 className="text-2xl font-bold muted">Bienvenue chez Marginal</h1>

@@ -1,4 +1,4 @@
-import { Contract } from "@marginal.credit/sdk";
+import { Contract } from "@marginal.credit/sdk-toolkit";
 import { z } from "zod";
 
 export const SubscriptionApi = {

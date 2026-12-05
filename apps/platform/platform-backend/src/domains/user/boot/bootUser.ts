@@ -3,7 +3,7 @@ import type {
   InMemoryIntentBus,
   MongoTransactionPerformer,
   NodeDatetimeService,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 import type { Db } from "mongodb";
 
 import { ClaimKeyCommandHandler } from "../application/commands/claimKey.command";

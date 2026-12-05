@@ -5,7 +5,7 @@ import {
   ApplicationError,
   Command,
   CommandHandler,
-} from "@marginal.credit/backend-framework";
+} from "@marginal.credit/backend-toolkit";
 
 import type { Email } from "../../domain/email";
 import type { UserStore } from "../user.store";
